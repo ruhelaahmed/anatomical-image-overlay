@@ -1,0 +1,17 @@
+__pycache__/
+ovenv/
+
+# Added for public release
+.env
+.env.*
+!.env.example
+token.json
+credentials.json
+sessions/
+tokens/
+node_modules/
+.venv/
+*.pyc
+.next/
+.vercel/
+.DS_Store
